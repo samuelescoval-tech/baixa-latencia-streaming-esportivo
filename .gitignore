@@ -1,0 +1,16 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Arquivos temporários
+*.tmp
+*.log
+*.bak
+~$*
+
+# Python/cache, caso use depois
+__pycache__/
+*.pyc
