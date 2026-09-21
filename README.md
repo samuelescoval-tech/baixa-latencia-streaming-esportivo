@@ -108,6 +108,17 @@ baixa-latencia-streaming-esportivo/
 └── LICENSE
 ```
 
+## Roteiro de leitura
+
+1. [Resumo executivo](docs/resumo-executivo.pdf).
+2. [Projeto piloto completo](docs/projeto-piloto-hibrido.pdf).
+3. [Apresentação](docs/apresentacao.pdf).
+4. [Modelo de coleta de dados](data-model/modelo-planilha-coleta.md).
+5. [Fontes e referências](references/fontes.md).
+
+Consulte também o [índice de documentos](docs/README.md) e a [licença](LICENSE).
+O material é um estudo e uma proposta de piloto; não há aplicação para instalar.
+
 ## Documentos
 
 A pasta `docs/` contém os materiais principais do projeto:
